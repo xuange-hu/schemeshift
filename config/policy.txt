@@ -1,0 +1,6 @@
+allow http
+allow https
+resolvable s3
+resolvable gs
+allow *
+host 169.254.169.254
