@@ -1,6 +1,6 @@
 # schemeshift
 
-****下载白名单只写了 http/https，模型却没有拒绝 s3:// gs:// file:// —— schemeshift 用「声明允许集 vs 实际可解析集」的集合差找出缺口。**** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
+**下载白名单只写了 http/https，模型却没有拒绝 s3:// gs:// file:// —— schemeshift 用「声明允许集 vs 实际可解析集」的集合差找出缺口。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
 
