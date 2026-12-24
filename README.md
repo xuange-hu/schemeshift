@@ -6,20 +6,26 @@
 
 ```bash
 cd schemeshift
-python -m pip install -e .
+python -m pip install "schemeshift @ git+https://github.com/xuange-hu/schemeshift@v1"
 python -m schemeshift --policy config/policy.txt
 python -m schemeshift --policy config/policy.txt --format json
 python -m schemeshift --policy config/policy.txt --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 schemeshift report
-  scanned   : 5
-  findings  : 2
-  [critical  ] SC001 policy.txt:4 credentialed scheme not denied
-             evidence: resolvable=s3 deny=http,https
+  scanned   : 6
+  findings  : 4
+  [critical] SC001 policy.txt:1 credentialed scheme not denied
+             evidence: resolvable=gs deny=-
+  [critical] SC001 policy.txt:1 credentialed scheme not denied
+             evidence: resolvable=s3 deny=-
+  [high    ] SC002 policy.txt:5 wildcard scheme allow
+             evidence: allow *
+  [high    ] SC003 policy.txt:6 metadata host reachable
+             evidence: host 169.254.169.254
 ```
 
 ## 规则表
